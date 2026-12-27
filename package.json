@@ -1,0 +1,11 @@
+{
+  "name": "ember-ark",
+  "version": "0.1.0",
+  "private": true,
+  "description": "余烬方舟 Ember Ark — 深空几何 Roguelite 生存（零依赖 HTML5 Canvas + WebAudio）",
+  "scripts": {
+    "test": "node tools/test-engine.mjs",
+    "sim": "node tools/sim-test.mjs --cores pulse,bulwark,swarm --seeds 1,2,3,4,5",
+    "serve": "python -m http.server 8765 --bind 127.0.0.1"
+  }
+}
