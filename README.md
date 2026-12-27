@@ -2,6 +2,8 @@
 
 > v0.1.0 垂直切片｜工作标题（Working Title）｜深空几何 Roguelite 生存
 > 一句话：**驾驭一枚即将熄灭的核心，用 40 条回路拼出自己的方舟。**
+>
+> **在线直接玩：** <https://bianshenwei.github.io/ember-ark/> ｜ **GitHub 仓库：** <https://github.com/bianshenwei/ember-ark>
 
 这是一款纯前端、零外部素材、无第三方依赖的原创网页游戏：HTML5 Canvas2D + Web Audio API，所有视觉、图标与声音均由代码实时生成。它把五款参考游戏的优点熔进了一个小而完整的循环：
 
